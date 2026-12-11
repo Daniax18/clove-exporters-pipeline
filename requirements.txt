@@ -1,0 +1,8 @@
+dlt[duckdb]
+dbt-duckdb
+dagster
+dagster-webserver
+dagster-dlt
+dagster-dbt
+EOF
+pip install -r requirements.txt

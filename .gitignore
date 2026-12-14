@@ -37,3 +37,6 @@ dashboard/build/
 Thumbs.db
 .vscode/
 .idea/
+
+ingestion/check_monthly.py
+ingestion/explore_api.py
